@@ -18,4 +18,4 @@ Draft Todo List:
 + ability to load parameters (pval, zone, mult)
 + doc strings
 + add HFB (provided by Kolja Rotzoll)
-+ Move to Git and Github *DONE*
++ Move to Git and Github -- *DONE*
