@@ -20,3 +20,5 @@ Draft Todo List:
 + add HFB (provided by Kolja Rotzoll)
 + Move to Git and Github -- *DONE*
 + congratulate Joe for making a great wiki
+
+What everybody is working on:
