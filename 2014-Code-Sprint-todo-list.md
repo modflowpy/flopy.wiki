@@ -7,7 +7,7 @@ In Attendance:
 + Jeremy White
 + Chris Langevin
 + Jeff Starn
-+ Mike Fienen
++ ~~Mike Fienen~~
 
 Draft Todo List:
 + Zero-based cell indexing throughout; convert to one-based in write methods
