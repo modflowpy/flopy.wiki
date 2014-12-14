@@ -12,7 +12,7 @@ In Attendance:
 Draft Todo List:
 + Zero-based cell indexing throughout; convert to one-based in write methods
 + Generic list utility (similar to array utility)
-+ kwargs input for all packages?
++ ~~kwargs input for all packages?~~
 + USG compatibility (nodenumber versus i, j, k)
 + load methods
 + ability to load parameters (pval, zone, mult)
