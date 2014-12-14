@@ -22,3 +22,4 @@ Draft Todo List:
 + congratulate Joe for making a great wiki
 
 What everybody is working on:
++ Jeremy: list_util kind of function like array_util
