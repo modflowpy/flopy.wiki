@@ -1,6 +1,6 @@
 flopy
 
-  modflow
+  **modflow**
 *     __init__.py [chris]
 *     mf.py [chris]
 *     mfaddoutsidefile.py [jeremy]
@@ -40,10 +40,16 @@ flopy
 *     mfwel.py [jeremy]
 *     mfzon.py [joe]
 
+  **mt3d** [vincent]
 
-  mt3d
-  seawat
-  utils
+  **seawat** [chris]
+
+  **utils**
+*     __init__.py [jeremy]
+*     binaryfile.py [chris]
+*     mfreadnam.py [mike]
+*     util_array.py [jeremy]
+*     util_list.py [jeremy]
 
   __init__.py [chris]
   mbase.py [chris]
