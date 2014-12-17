@@ -1,4 +1,4 @@
-flopy
+The following is a list of docstring tasks for the gang.
 
   **modflow**
 *     __init__.py [chris]
