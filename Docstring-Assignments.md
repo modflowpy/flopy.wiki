@@ -40,9 +40,12 @@ flopy
 *     mfwel.py [jeremy]
 *     mfzon.py [joe]
 
+
   **mt3d** [vincent]
 
+
   **seawat** [chris]
+
 
   **utils**
 *     __init__.py [jeremy]
@@ -51,6 +54,8 @@ flopy
 *     util_array.py [jeremy]
 *     util_list.py [jeremy]
 
+
   __init__.py [chris]
   mbase.py [chris]
   version.py [joe]
+
