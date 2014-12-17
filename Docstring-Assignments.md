@@ -1,6 +1,49 @@
 flopy
+
   modflow
+    __init__.py [chris]
+    mf.py [chris]
+    mfaddoutsidefile.py [jeremy]
+    mfbas.py [chris]
+    mfbcf.py [mark]
+    mfbct.py [chris]
+    mfchd.py [mike]
+    mfde4.py [joe]
+    mfdis.py [vincent]
+    mfdrn.py [jeff]
+    mfevt.py [jeremy]
+    mfghb.py [mark]
+    mfgmg.py [chris]
+    mflmt.py [mike]
+    mflpf.py [vincent]
+    mfmlt.py [joe]
+    mfmnw1.py [jeff]
+    mfmnw2.py [jeff]
+    mfmnwi.py [jeff]
+    mfnwt.py [joe]
+    mfoc.py [chris]
+    mfparbc.py [joe]
+    mfpbc.py [vincent]
+    mfpcg.py [joe]
+    mfpcgn.py [jeremy]
+    mfpks.py [joe]
+    mfrch.py [mark]
+    mfriv.py [jeremy]
+    mfsip.py [jeff]
+    mfsms.py [chris]
+    mfsor.py [mark]
+    mfswi.py [mark]
+    mfswi2.py [mark]
+    mfswr1.py [joe]
+    mfupw.py [chris]
+    mfuzf1.py [jeff]
+    mfwel.py [jeremy]
+    mfzon.py [joe]
+
   mt3d
   seawat
   utils
-  
+
+  __init__.py [chris]
+  mbase.py [chris]
+  version.py [joe]
