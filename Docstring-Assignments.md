@@ -50,7 +50,7 @@ The following is a list of docstring tasks for the gang.
   **utils**
 *     ~~__init__.py [jeremy]~~
 *     binaryfile.py [chris]
-*     mfreadnam.py [mike]
+*     ~~mfreadnam.py [mike]~~
 *     ~~util_array.py [jeremy]~~
 *     ~~util_list.py [jeremy]~~
 
