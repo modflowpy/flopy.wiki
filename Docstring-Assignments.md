@@ -52,7 +52,7 @@ The following is a list of docstring tasks for the gang.
 *     binaryfile.py [chris]
 *     mfreadnam.py [mike]
 *     ~~util_array.py [jeremy]~~
-*     util_list.py [jeremy]
+*     ~~util_list.py [jeremy]~~
 
 
   __init__.py [chris]
