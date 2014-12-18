@@ -5,7 +5,7 @@ The following is a list of docstring tasks for the gang.
 *     mf.py [chris]
 *     mfaddoutsidefile.py [jeremy]
 *     mfbas.py [chris]
-*     mfbcf.py [mark]
+*     ~~mfbcf.py [mark]~~
 *     mfbct.py [chris]
 *     ~~mfchd.py [mike]~~
 *     mfde4.py [joe]
