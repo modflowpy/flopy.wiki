@@ -14,7 +14,7 @@ The following is a list of docstring tasks for the gang.
 *     mfevt.py [jeremy]
 *     mfghb.py [mark]
 *     mfgmg.py [chris]
-*     mflmt.py [mike]
+*     ~~mflmt.py [mike]~~
 *     mflpf.py [vincent]
 *     mfmlt.py [joe]
 *     mfmnw1.py [jeff]
