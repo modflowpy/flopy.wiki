@@ -12,7 +12,7 @@ The following is a list of docstring tasks for the gang.
 *     mfdis.py [vincent]
 *     mfdrn.py [jeff]
 *     mfevt.py [jeremy]
-*     mfghb.py [mark]
+*     ~~mfghb.py [mark]~~
 *     mfgmg.py [chris]
 *     ~~mflmt.py [mike]~~
 *     mflpf.py [vincent]
