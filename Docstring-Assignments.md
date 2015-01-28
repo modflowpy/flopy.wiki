@@ -21,7 +21,7 @@ The following is a list of docstring tasks for the gang.
 *     mfmnw1.py [jeff]
 *     mfmnw2.py [jeff]
 *     mfmnwi.py [jeff]
-*     mfnwt.py [joe]
+*     ~~mfnwt.py [joe]~~
 *     mfoc.py [chris]
 *     mfparbc.py [joe]
 *     mfpbc.py [vincent]
