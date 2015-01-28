@@ -24,7 +24,7 @@ The following is a list of docstring tasks for the gang.
 *     mfoc.py [chris]
 *     mfparbc.py [joe]
 *     mfpbc.py [vincent]
-*     mfpcg.py [joe]
+*     ~~mfpcg.py [joe]~~
 *     mfpcgn.py [jeremy]
 *     mfpks.py [joe]
 *     ~~mfrch.py [mark]~~
