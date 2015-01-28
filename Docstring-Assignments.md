@@ -16,7 +16,7 @@ The following is a list of docstring tasks for the gang.
 *     mfgmg.py [chris]
 *     ~~mflmt.py [mike]~~
 *     mflpf.py [vincent]
-*     mfmlt.py [joe]
+*     ~~mfmlt.py [joe]~~
 *     mfmnw1.py [jeff]
 *     mfmnw2.py [jeff]
 *     mfmnwi.py [jeff]
@@ -27,6 +27,7 @@ The following is a list of docstring tasks for the gang.
 *     ~~mfpcg.py [joe]~~
 *     mfpcgn.py [jeremy]
 *     mfpks.py [joe]
+*     ~~mfpval.py [joe]~~
 *     ~~mfrch.py [mark]~~
 *     mfriv.py [jeremy]
 *     mfsip.py [jeff]
@@ -38,7 +39,7 @@ The following is a list of docstring tasks for the gang.
 *     mfupw.py [chris]
 *     mfuzf1.py [jeff]
 *     mfwel.py [jeremy]
-*     mfzon.py [joe]
+*     ~~mfzon.py [joe]~~
 *
 
   **mt3d** [vincent]
