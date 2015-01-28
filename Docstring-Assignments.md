@@ -8,7 +8,7 @@ The following is a list of docstring tasks for the gang.
 *     ~~mfbcf.py [mark]~~
 *     mfbct.py [chris]
 *     ~~mfchd.py [mike]~~
-*     mfde4.py [joe]
+*     ~~mfde4.py [kolja\joe]~~
 *     mfdis.py [vincent]
 *     mfdrn.py [jeff]
 *     mfevt.py [jeremy]
