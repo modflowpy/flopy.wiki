@@ -33,8 +33,8 @@ The following is a list of docstring tasks for the gang.
 *     mfsms.py [chris]
 *     mfsor.py [mark]
 *     mfswi.py [mark]
-*     mfswi2.py [mark]
-*     mfswr1.py [joe]
+*     ~~mfswi2.py [mark]~~
+*     ~~mfswr1.py [joe]~~
 *     mfupw.py [chris]
 *     mfuzf1.py [jeff]
 *     mfwel.py [jeremy]
