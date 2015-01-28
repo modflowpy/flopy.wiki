@@ -14,6 +14,7 @@ The following is a list of docstring tasks for the gang.
 *     mfevt.py [jeremy]
 *     ~~mfghb.py [mark]~~
 *     mfgmg.py [chris]
+*     ~~mfhfb.py [kolja\joe]~~
 *     ~~mflmt.py [mike]~~
 *     mflpf.py [vincent]
 *     ~~mfmlt.py [joe]~~
@@ -41,10 +42,15 @@ The following is a list of docstring tasks for the gang.
 *     mfwel.py [jeremy]
 *     ~~mfzon.py [joe]~~
 
+----
+
   **mt3d** [vincent]
+
+----
 
   **seawat** [chris]
 
+----
   **utils**
 *     ~~__init__.py [jeremy]~~
 *     binaryfile.py [chris]
