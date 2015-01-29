@@ -23,11 +23,12 @@ The following is a list of docstring tasks for the gang.
 *     mfmnwi.py [jeff]
 *     ~~mfnwt.py [joe]~~
 *     mfoc.py [chris]
-*     mfparbc.py [joe]
+*     ~~mfpar.py [joe]~~
+*     ~~mfparbc.py [joe]~~
 *     mfpbc.py [vincent]
 *     ~~mfpcg.py [joe]~~
 *     mfpcgn.py [jeremy]
-*     mfpks.py [joe]
+*     ~~mfpks.py [joe]~~
 *     ~~mfpval.py [joe]~~
 *     ~~mfrch.py [mark]~~
 *     mfriv.py [jeremy]
@@ -35,7 +36,7 @@ The following is a list of docstring tasks for the gang.
 *     mfsms.py [chris]
 *     mfsor.py [mark]
 *     mfswi.py [mark]
-*     ~~mfswi2.py [mark]~~
+*     ~~mfswi2.py [mark\joe]~~
 *     ~~mfswr1.py [joe]~~
 *     mfupw.py [chris]
 *     mfuzf1.py [jeff]
@@ -63,5 +64,5 @@ The following is a list of docstring tasks for the gang.
 
   mbase.py [chris]
 
-  version.py [joe]
+  _version.py [joe] - not typically done_
 
