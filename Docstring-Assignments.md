@@ -32,7 +32,7 @@ The following is a list of docstring tasks for the gang.
 *     ~~mfpval.py [joe]~~
 *     ~~mfrch.py [mark]~~
 *     mfriv.py [jeremy]
-*     mfsip.py [jeff]
+*     ~~mfsip.py [jeff]~~
 *     mfsms.py [chris]
 *     mfsor.py [mark]
 *     mfswi.py [mark]
