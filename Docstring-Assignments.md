@@ -18,9 +18,9 @@ The following is a list of docstring tasks for the gang.
 *     ~~mflmt.py [mike]~~
 *     mflpf.py [vincent]
 *     ~~mfmlt.py [joe]~~
-*     mfmnw1.py [jeff]
-*     mfmnw2.py [jeff]
-*     mfmnwi.py [jeff]
+*     ~~mfmnw1.py [jeff]~~
+*     ~~mfmnw2.py [jeff]~~
+*     ~~mfmnwi.py [jeff]~~
 *     ~~mfnwt.py [joe]~~
 *     mfoc.py [chris]
 *     ~~mfpar.py [joe]~~
