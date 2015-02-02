@@ -39,7 +39,7 @@ The following is a list of docstring tasks for the gang.
 *     ~~mfswi2.py [mark\joe]~~
 *     ~~mfswr1.py [joe]~~
 *     mfupw.py [chris]
-*     mfuzf1.py [jeff]
+*     ~~mfuzf1.py [jeff]~~
 *     ~~mfwel.py [jeremy\joe]~~
 *     ~~mfzon.py [joe]~~
 
