@@ -1,6 +1,7 @@
 ### Version 3.2.13
 
-* New feature 1
+* ModflowFlwob: Variable `irefsp` is now a zero-based integer ([#596](https://github.com/modflowpy/flopy/pull/596))
+* ModflowFlwob: Added a load method and increased precision of `toffset` when writing to file ([#598](https://github.com/modflowpy/flopy/pull/598)) **Joe Hughes says: ["_**I will have to remember to update the supported packages markdown prior to the release (maybe you can add a note in the wiki).**_"](https://github.com/modflowpy/flopy/pull/598#issuecomment-505162094)
 * New feature 2
 
 * Bug fixes:
