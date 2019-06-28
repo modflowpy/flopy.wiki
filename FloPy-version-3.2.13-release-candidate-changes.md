@@ -6,5 +6,5 @@
 
 * Bug fixes:
 
-    * When using the default `iuzfbnd=None` in the `__init__` routine of mtuzt, instantiation IUZBND was generating a 3D array instead of a 2D array.  Now generates a 2D array
+    * When using the default `iuzfbnd=None` in the `__init__` routine of mtuzt.py, instantiation of IUZBND was generating a 3D array instead of a 2D array.  Now generates a 2D array
     * Bug fix 2
