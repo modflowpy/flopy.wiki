@@ -18,3 +18,4 @@
     * Exporting individual array and list data to a shapefile was producing an invalid attribute error. Attribute reference has been fixed.
     * Fix UnboundLocalError and typo with `flopy.export.shapefile_utils.CRS` class ([#608](https://github.com/modflowpy/flopy/pull/608))
     * Fix Python 2.7 issue with `flopy.export.utils.export_contourf` ([#625](https://github.com/modflowpy/flopy/pull/625))
+    * When loading a MT3D-USGS model, keyword options (if used) were ignored ([#649](https://github.com/modflowpy/flopy/pull/649))
