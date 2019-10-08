@@ -6,7 +6,7 @@
 * New feature `Raster` ([#634](https://github.com/modflowpy/flopy/pull/634)): The Raster object allows the user to load raster files (Geotiff, arc ascii, .img) and sample points, sample polygons, create cross sections, crop, and resample raster data to a Grid.  Cropping has been implemented using a modified version of the ray casting algorithm for speed purposes. Resampling a raster can be performed with structured, vertex, and unstructured Grids. Rasters will return a numpy array of resampled data in the same shape as the Grid. The Raster class is available by calling `flopy.utils.Raster`. The functionality requires rasterio and scipy. See the ([example notebook](https://github.com/modflowpy/flopy/blob/develop/examples/Notebooks/flopy3_raster_intersection.ipynb)) for an overview of this feature.
 * Modify NAM and MFList output files to remove excessive whitespace ([#622](https://github.com/modflowpy/flopy/pull/622))
 * Deprecate `crs` class from `flopy.utils.reference` in favor of `CRS` class from `flopy.export.shapefile_utils` ([#608](https://github.com/modflowpy/flopy/pull/608))
-
+* New feature in `PlotCrossSection` ([#660](https://github.com/modflowpy/flopy/issues/660)). Added a `geographic_coords` parameter flag to `PlotCrossSection` which allows the user to plot cross sections with geographic coordinates on the x-axis. The default behavior is to plot distance along cross sectional line on the x-axis. See the ([example notebook](https://github.com/modflowpy/flopy/blob/develop/examples/Notebooks/flopy3_PlotCrossSection_demo.ipynb)) for an overview of this feature.
 * Bug fixes:
 
     * When using the default `iuzfbnd=None` in the `__init__` routine of mtuzt.py, instantiation of IUZBND was generating a 3D array instead of a 2D array.  Now generates a 2D array
@@ -19,3 +19,5 @@
     * Fix UnboundLocalError and typo with `flopy.export.shapefile_utils.CRS` class ([#608](https://github.com/modflowpy/flopy/pull/608))
     * Fix Python 2.7 issue with `flopy.export.utils.export_contourf` ([#625](https://github.com/modflowpy/flopy/pull/625))
     * When loading a MT3D-USGS model, keyword options (if used) were ignored ([#649](https://github.com/modflowpy/flopy/pull/649))
+    * When loading a modflow model, spatial reference information was not being passed to the SpatialReference class ([#659](https://github.com/modflowpy/flopy/issues/659)) 
+    * Fix specifysurfk option in UZF, ModflowUZF1 read and write surfk variable
