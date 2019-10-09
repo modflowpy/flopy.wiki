@@ -7,6 +7,8 @@
 * Modify NAM and MFList output files to remove excessive whitespace ([#622](https://github.com/modflowpy/flopy/pull/622))
 * Deprecate `crs` class from `flopy.utils.reference` in favor of `CRS` class from `flopy.export.shapefile_utils` ([#608](https://github.com/modflowpy/flopy/pull/608))
 * New feature in `PlotCrossSection` ([#660](https://github.com/modflowpy/flopy/issues/660)). Added a `geographic_coords` parameter flag to `PlotCrossSection` which allows the user to plot cross sections with geographic coordinates on the x-axis. The default behavior is to plot distance along cross sectional line on the x-axis. See the ([example notebook](https://github.com/modflowpy/flopy/blob/develop/examples/Notebooks/flopy3_PlotCrossSection_demo.ipynb)) for an overview of this feature.
+* New feature with binaryfile readers, including `HeadFile` and `CellBudgetFile` ([#669](https://github.com/modflowpy/flopy/pull/669)): [`with` statement](https://docs.python.org/3/reference/compound_stmts.html#with) is supported to open files for reading in a context manager, which automatically close when done or if an exception is raised.
+
 * Bug fixes:
 
     * When using the default `iuzfbnd=None` in the `__init__` routine of mtuzt.py, instantiation of IUZBND was generating a 3D array instead of a 2D array.  Now generates a 2D array
