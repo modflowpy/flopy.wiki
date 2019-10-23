@@ -8,6 +8,7 @@
 * Deprecate `crs` class from `flopy.utils.reference` in favor of `CRS` class from `flopy.export.shapefile_utils` ([#608](https://github.com/modflowpy/flopy/pull/608))
 * New feature in `PlotCrossSection` ([#660](https://github.com/modflowpy/flopy/issues/660)). Added a `geographic_coords` parameter flag to `PlotCrossSection` which allows the user to plot cross sections with geographic coordinates on the x-axis. The default behavior is to plot distance along cross sectional line on the x-axis. See the ([example notebook](https://github.com/modflowpy/flopy/blob/develop/examples/Notebooks/flopy3_PlotCrossSection_demo.ipynb)) for an overview of this feature.
 * New feature with binaryfile readers, including `HeadFile` and `CellBudgetFile` ([#669](https://github.com/modflowpy/flopy/pull/669)): [`with` statement](https://docs.python.org/3/reference/compound_stmts.html#with) is supported to open files for reading in a context manager, which automatically close when done or if an exception is raised.
+* Improved the flopy list reader for MODFLOW stress packages (for mf2005, mfnwt, etc.), which may use SFAC to scale certain columns depending on the package.  The list reading now supports reading from external files, in addition to open/close.  The (binary) option is also supported for both open/close and external.  This new list reader is used for reading standard stress package lists and also lists used to create parameters.  The new list reader should be consistent with MODFLOW behavior.
 
 * Bug fixes:
 
@@ -23,3 +24,4 @@
     * When loading a MT3D-USGS model, keyword options (if used) were ignored ([#649](https://github.com/modflowpy/flopy/pull/649))
     * When loading a modflow model, spatial reference information was not being passed to the SpatialReference class ([#659](https://github.com/modflowpy/flopy/issues/659)) 
     * Fix specifysurfk option in UZF, ModflowUZF1 read and write surfk variable
+    * Fix minor errors in flopy gridgen wrapper
