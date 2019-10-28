@@ -22,6 +22,9 @@
     * Fix UnboundLocalError and typo with `flopy.export.shapefile_utils.CRS` class ([#608](https://github.com/modflowpy/flopy/pull/608))
     * Fix Python 2.7 issue with `flopy.export.utils.export_contourf` ([#625](https://github.com/modflowpy/flopy/pull/625))
     * When loading a MT3D-USGS model, keyword options (if used) were ignored ([#649](https://github.com/modflowpy/flopy/pull/649))
-    * When loading a modflow model, spatial reference information was not being passed to the SpatialReference class ([#659](https://github.com/modflowpy/flopy/issues/659)) 
+    * When loading a modflow model, spatial reference information was not being passed to the SpatialReference class ([#659](https://github.com/modflowpy/flopy/issues/659))
     * Fix specifysurfk option in UZF, ModflowUZF1 read and write surfk variable
     * Fix minor errors in flopy gridgen wrapper
+    * Close opened files after loading, to reduce `ResourceWarning` messages ([#673](https://github.com/modflowpy/flopy/issues/673))
+    * Fix bugs related to flake8's F821 "undefined name 'name'", which includes issues related to Mt3dPhc, ModflowSfr2, ModflowDe4, ListBudget, and ModflowSms ([#686](https://github.com/modflowpy/flopy/issues/686))
+    * Fix bugs related to flake8's F811 "redefinition of unused 'name'" ([#688](https://github.com/modflowpy/flopy/issues/688))
