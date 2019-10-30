@@ -28,3 +28,5 @@
     * Close opened files after loading, to reduce `ResourceWarning` messages ([#673](https://github.com/modflowpy/flopy/issues/673))
     * Fix bugs related to flake8's F821 "undefined name 'name'", which includes issues related to Mt3dPhc, ModflowSfr2, ModflowDe4, ListBudget, and ModflowSms ([#686](https://github.com/modflowpy/flopy/issues/686))
     * Fix bugs related to flake8's F811 "redefinition of unused 'name'" ([#688](https://github.com/modflowpy/flopy/issues/688))
+    * Fix bugs related to flake8's W605 "invalid escape sequence '\s'" (or similar) ([#700](https://github.com/modflowpy/flopy/issues/700))
+    * Fix EpsgReference class behavior with JSON user files ([#702](https://github.com/modflowpy/flopy/issues/702))
