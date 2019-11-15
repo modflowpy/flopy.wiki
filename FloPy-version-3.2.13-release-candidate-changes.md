@@ -36,3 +36,4 @@
     * Fix bugs related to flake8's W605 "invalid escape sequence '\s'" (or similar) ([#700](https://github.com/modflowpy/flopy/issues/700))
     * Fix EpsgReference class behavior with JSON user files ([#702](https://github.com/modflowpy/flopy/issues/702))
     * Fix ModflowSfr2 read write logic for all combinations of isfropt and icalc
+    * IRCH array of the Recharge Package is now a zero-based variable, which means an IRCH value of 0 corresponds to the top model layer ([#715](https://github.com/modflowpy/flopy/issues/715))
