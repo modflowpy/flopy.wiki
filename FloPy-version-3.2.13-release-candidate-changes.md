@@ -38,3 +38,4 @@
     * Fix ModflowSfr2 read write logic for all combinations of isfropt and icalc
     * IRCH array of the Recharge Package is now a zero-based variable, which means an IRCH value of 0 corresponds to the top model layer ([#715](https://github.com/modflowpy/flopy/issues/715))
     * MODFLOW lists were not always read correctly if they used the SFAC or binary options or were used to define parameters ([#683](https://github.com/modflowpy/flopy/issues/683))
+    * Changed VDF Package density limiter defaults to zero ([#646](https://github.com/modflowpy/flopy/issues/646))
