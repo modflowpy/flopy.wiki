@@ -11,6 +11,7 @@
 * Improved the flopy list reader for MODFLOW stress packages (for mf2005, mfnwt, etc.), which may use SFAC to scale certain columns depending on the package.  The list reading now supports reading from external files, in addition to open/close.  The (binary) option is also supported for both open/close and external.  This new list reader is used for reading standard stress package lists and also lists used to create parameters.  The new list reader should be consistent with MODFLOW behavior.
 * SfrFile detects additional columns ([#708](https://github.com/modflowpy/flopy/issues/708))
 * Add a `default_float_format` property to mfsfr2, which is string formatted by NumPy versions > 1.14.0, or `{:.8g}` for older NumPy versions ([#710](https://github.com/modflowpy/flopy/issues/710))
+* Support for pyshp 1.2.1 dropped, pyshp 2.1.0 support maintained
 
 * Bug fixes:
 
@@ -32,3 +33,4 @@
     * Fix bugs related to flake8's F811 "redefinition of unused 'name'" ([#688](https://github.com/modflowpy/flopy/issues/688))
     * Fix bugs related to flake8's W605 "invalid escape sequence '\s'" (or similar) ([#700](https://github.com/modflowpy/flopy/issues/700))
     * Fix EpsgReference class behavior with JSON user files ([#702](https://github.com/modflowpy/flopy/issues/702))
+    * Fix ModflowSfr2 read write logic for all combinations of isfropt and icalc
