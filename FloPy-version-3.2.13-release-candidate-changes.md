@@ -12,6 +12,7 @@
 * SfrFile detects additional columns ([#708](https://github.com/modflowpy/flopy/issues/708))
 * Add a `default_float_format` property to mfsfr2, which is string formatted by NumPy versions > 1.14.0, or `{:.8g}` for older NumPy versions ([#710](https://github.com/modflowpy/flopy/issues/710))
 * Support for pyshp 1.2.1 dropped, pyshp 2.1.0 support maintained
+* Improved VTK export capabilities.  Added export for VTK at array level, package level, and model level.  Added binary head file export and cell by cell file export.  Added the ability to export point scalars in addition to cell scalars, and added smooth surface generation.  VTK export now supports writing transient data as well as exporting to binary .vtu files.  
 
 * Bug fixes:
 
