@@ -10,3 +10,8 @@
     * Fix issue in MNW2 when the input file uses wellids with inconsistent cases in Dataset 2 and 4. Internally the MNW2 will convert all wellids to lower case strings. [#736](https://github.com/modflowpy/flopy/pull/736)
     * 3
     * 4
+
+#### New notebooks
+* 1
+* 2
+
