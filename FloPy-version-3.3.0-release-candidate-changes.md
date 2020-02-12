@@ -24,5 +24,8 @@
 * flopy3_mf6_BasicPlotting.ipynb
 * flopy3_mf6_plotting_freyberg.ipynb
 
+#### Modified notebooks
+* minor tweak to flopy3_MT3DMS_examples.ipynb, problem 10: set top (north) and bottom (southern) boundary condition equal to constant head to match original problem input distributed with MT3DMS v5.3
+
 
 
