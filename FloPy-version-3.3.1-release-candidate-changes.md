@@ -2,8 +2,8 @@
 
 #### Changes
 
-* A
-* B
+* Add support for support for simple, moderate, complex solver setting for MODFLOW-USG (https://github.com/modflowpy/flopy/pull/906)
+* Add support for STR package IRDFLG and IPTFLG flags (https://github.com/modflowpy/flopy/pull/905)
 * C
 * Bug fixes:
 
