@@ -7,7 +7,7 @@
 * C
 * Bug fixes:
 
-    * Fix reading of total time in the SEAWAT list file reader (https://github.com/modflowpy/flopy/pull/910)
+    * Fix issue with ZoneBudget class for case where active cells are located in zone 0 [#882](https://github.com/modflowpy/flopy/issues/882)
     * Fix 2
     * Fix n
 
