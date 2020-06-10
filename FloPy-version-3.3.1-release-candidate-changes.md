@@ -7,7 +7,7 @@
 * C
 * Bug fixes:
 
-    * Fix 1
+    * Fix reading of total time in the SEAWAT list file reader (https://github.com/modflowpy/flopy/pull/910)
     * Fix 2
     * Fix n
 
