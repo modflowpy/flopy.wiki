@@ -11,8 +11,10 @@
 * Bug fixes:
 
     * Fix issue with ZoneBudget class for case where active cells are located in zone 0 [#882](https://github.com/modflowpy/flopy/issues/882)
-    * bug(GridIntersect): fix bug when intersecting geometries with rectangular grids with local refinement #845](https://github.com/modflowpy/flopy/issues/845).
+    * bug(GridIntersect): fix bug when intersecting geometries with rectangular grids with local refinement [#845](https://github.com/modflowpy/flopy/issues/845).
     * bug(GridIntersect): fix bug for converting intersection with MultiPolygons to real-world coordinates in structured method.
+    * bug(GridIntersect): fix bug when polygon was partly on edge of grid cell [#916](https://github.com/modflowpy/flopy/issues/916)
+    * bug(GridIntersect): fix bug intersecting linestrings moving in and out of gridcells in structured mode [#916](https://github.com/modflowpy/flopy/issues/917)
     * fix(pyproj): remove pyproj.Proj's errcheck keyword option.
     * Fix n
 
