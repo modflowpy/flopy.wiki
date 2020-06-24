@@ -1,3 +1,5 @@
+## _No need to fill this out - We now have a script to scrape changes from git log in the release subdirectory_
+
 ### Version 3.3.1: _target release date 06/26/2020_
 
 #### Changes
