@@ -11,7 +11,7 @@
 * Improve GridIntersect (#903), derive intersection method from grid type, improve performance of intersection operations in vertex mode, add intersects() method for fast check which cells intersect with shape, add option to skip building STR-tree in vertex mode.
 * feat(netcdf): use modern features from pyproj>=2.2.0. Support newer CRS and Transformer classes, but also support older Proj class from previous versions of pyproj.
 * feat(CellBudgetFile): updates to automatically determine precision of budget file [#823](https://github.com/modflowpy/flopy/pull/823)
-* feat(ModflowAg): Added the ModflowAg package for Modflow-NWT (#922)
+* feat(ModflowAg): Added the ModflowAg package for Modflow-NWT [#922](https://github.com/modflowpy/flopy/pull/922) 
 * update(ModflowUZF): Update Modflow-UZF options and arrays for Modflow-NWT release [#922](https://github.com/modflowpy/flopy/pull/922)
 
 * Bug fixes:
